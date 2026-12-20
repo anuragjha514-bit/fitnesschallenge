@@ -1,154 +1,720 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>30 Days Fitness Challenge | Start Your Transformation</title>
-<meta name="description" content="Start your 30-day fitness journey with a beginner-friendly Hinglish workout and Indian diet guide.">
+
+<title>30 Days Fitness Challenge | Start Your Fitness Journey</title>
+
+<meta name="description" content="Get your 30 Days Fitness Challenge Hinglish ebook with workout plan, Indian diet guide and daily fitness tracker.">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#090d0b;--card:#121a15;--green:#b6ff4a;--white:#f5f8f3;--muted:#a8b2a9}
-body{font-family:Arial,sans-serif;background:var(--bg);color:var(--white);line-height:1.6}
-a{text-decoration:none;color:inherit}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 7%;border-bottom:1px solid #263329}
-.logo{font-weight:900;font-size:20px}.logo span{color:var(--green)}
-.nav-btn,.btn{background:var(--green);color:#10160d;padding:13px 22px;border-radius:9px;font-weight:800;display:inline-block}
-.hero{padding:75px 7% 65px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;background:radial-gradient(ellipse at 80% 30%,#263b1b 0%,transparent 45%)}
-.tag{color:var(--green);font-weight:800;letter-spacing:2px;font-size:12px}
-h1{font-size:clamp(40px,6vw,68px);line-height:1.06;margin:18px 0}
-h1 span{color:var(--green)}
-.hero p{color:var(--muted);font-size:18px;max-width:550px;margin-bottom:25px}
-.hero-art{min-height:330px;border:1px solid #405333;border-radius:24px;background:linear-gradient(145deg,#1b2b1b,#101610);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.hero-art:before{content:"";position:absolute;width:250px;height:250px;border:35px solid #b6ff4a22;border-radius:50%}
-.hero-art strong{font-size:100px;z-index:1}
-.hero-art small{position:absolute;bottom:25px;color:var(--green);font-weight:900;letter-spacing:3px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:25px 7%;background:#101611}
-.stat{text-align:center;padding:12px}.stat b{display:block;color:var(--green);font-size:25px}.stat span{color:var(--muted);font-size:13px}
-section{padding:65px 7%}
-.section-head{text-align:center;max-width:650px;margin:0 auto 35px}
-.section-head h2{font-size:34px;margin-bottom:10px}
-.section-head p{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--card);border:1px solid #263329;border-radius:16px;padding:25px}
-.card .icon{font-size:30px}.card h3{margin:12px 0 7px}.card p{color:var(--muted);font-size:14px}
-.days{background:#101611}
-.day-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.day{background:#172119;padding:18px;border-radius:12px;border:1px solid #2b3a2d}
-.day b{color:var(--green);display:block;font-size:18px}
-.day span{font-size:13px;color:var(--muted)}
-.cta-panel{background:linear-gradient(120deg,#1e3218,#111b13);border:1px solid #405333;border-radius:22px;padding:40px;text-align:center}
-.cta-panel h2{font-size:34px;margin-bottom:12px}
-.cta-panel p{color:var(--muted);margin-bottom:22px}
-.benefits{max-width:650px;margin:auto}
-.benefits li{list-style:none;padding:12px 0;border-bottom:1px solid #263329}
-.benefits li::before{content:"✓";color:var(--green);font-weight:bold;margin-right:12px}
-.faq{max-width:750px;margin:auto}
-details{background:var(--card);padding:18px;margin:10px 0;border-radius:10px}
-summary{cursor:pointer;font-weight:bold}
-details p{color:var(--muted);padding-top:12px}
-footer{text-align:center;padding:30px;color:var(--muted);font-size:13px;border-top:1px solid #263329}
-@media(max-width:750px){
-.hero{grid-template-columns:1fr;padding-top:50px}
-.hero-art{min-height:230px}.hero-art strong{font-size:75px}
-.grid{grid-template-columns:1fr 1fr}
-.day-grid{grid-template-columns:repeat(2,1fr)}
-.nav-btn{padding:10px 13px;font-size:13px}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
-@media(max-width:480px){.grid{grid-template-columns:1fr}.stats{padding:15px 3%}.stat b{font-size:20px}section{padding:48px 6%}.cta-panel{padding:28px 18px}}
+
+:root{
+  --bg:#080b09;
+  --card:#141b15;
+  --green:#c3ff36;
+  --yellow:#ffdc19;
+  --white:#ffffff;
+  --muted:#b5bdb5;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  line-height:1.6;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 7%;
+  background:#0d120e;
+  border-bottom:1px solid #293329;
+}
+
+.logo{
+  font-size:23px;
+  font-weight:900;
+}
+
+.logo span{
+  color:var(--green);
+}
+
+.btn{
+  display:inline-block;
+  background:var(--green);
+  color:#10150b;
+  padding:14px 24px;
+  border-radius:8px;
+  font-weight:900;
+  transition:.3s;
+}
+
+.btn:hover{
+  background:var(--yellow);
+  transform:translateY(-3px);
+}
+
+.hero{
+  padding:65px 7%;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+  align-items:center;
+  background:radial-gradient(circle at 80% 30%,#263b1b,transparent 50%);
+}
+
+.tag{
+  color:var(--green);
+  font-weight:900;
+  letter-spacing:2px;
+  font-size:13px;
+}
+
+h1{
+  font-size:clamp(40px,6vw,67px);
+  line-height:1.08;
+  margin:20px 0;
+}
+
+h1 span{
+  color:var(--yellow);
+}
+
+.hero p{
+  color:var(--muted);
+  font-size:17px;
+  margin-bottom:24px;
+}
+
+.hero-image img{
+  width:100%;
+  max-height:520px;
+  object-fit:contain;
+  border-radius:15px;
+  filter:drop-shadow(0 15px 30px #000);
+}
+
+.small-note{
+  font-size:12px!important;
+  margin-top:15px;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  padding:25px 7%;
+  background:#111811;
+}
+
+.stat{
+  text-align:center;
+}
+
+.stat b{
+  display:block;
+  font-size:26px;
+  color:var(--green);
+}
+
+.stat span{
+  color:var(--muted);
+  font-size:13px;
+}
+
+section{
+  padding:65px 7%;
+}
+
+.section-head{
+  text-align:center;
+  max-width:700px;
+  margin:0 auto 35px;
+}
+
+.section-head h2{
+  font-size:35px;
+  margin-bottom:10px;
+}
+
+.section-head p{
+  color:var(--muted);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.card{
+  background:var(--card);
+  padding:25px;
+  border:1px solid #293329;
+  border-radius:15px;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:var(--green);
+}
+
+.icon{
+  font-size:35px;
+}
+
+.card h3{
+  margin:12px 0 8px;
+}
+
+.card p{
+  color:var(--muted);
+  font-size:14px;
+}
+
+.journey{
+  background:#111811;
+}
+
+.transformation-image{
+  width:100%;
+  display:block;
+  border-radius:16px;
+  margin:30px auto 0;
+  box-shadow:0 15px 40px #0008;
+}
+
+.day-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  margin-top:30px;
+}
+
+.day{
+  padding:22px 15px;
+  background:var(--card);
+  border:1px solid #34412e;
+  border-radius:12px;
+  text-align:center;
+}
+
+.day b{
+  color:var(--green);
+  display:block;
+  font-size:19px;
+}
+
+.day span{
+  color:var(--muted);
+  font-size:13px;
+}
+
+.benefits{
+  max-width:700px;
+  margin:auto;
+}
+
+.benefits li{
+  list-style:none;
+  padding:14px;
+  border-bottom:1px solid #293329;
+}
+
+.benefits li:before{
+  content:"✓";
+  color:var(--green);
+  font-weight:bold;
+  margin-right:12px;
+}
+
+.cta{
+  background:linear-gradient(130deg,#263b1b,#111811);
+  border:1px solid #506b35;
+  border-radius:20px;
+  padding:45px 25px;
+  text-align:center;
+}
+
+.cta h2{
+  font-size:36px;
+  margin:15px 0;
+}
+
+.cta p{
+  color:var(--muted);
+  margin-bottom:25px;
+}
+
+.faq{
+  max-width:750px;
+  margin:auto;
+}
+
+details{
+  background:var(--card);
+  padding:18px;
+  border-radius:10px;
+  margin:12px 0;
+}
+
+summary{
+  font-weight:bold;
+  cursor:pointer;
+}
+
+details p{
+  color:var(--muted);
+  padding-top:12px;
+}
+
+footer{
+  padding:30px 7%;
+  text-align:center;
+  background:#050705;
+  color:var(--muted);
+  font-size:13px;
+}
+
+@media(max-width:750px){
+
+  .hero{
+    grid-template-columns:1fr;
+    padding:45px 6%;
+    gap:25px;
+  }
+
+  .hero-image{
+    order:-1;
+  }
+
+  .hero-image img{
+    max-height:420px;
+  }
+
+  .grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .day-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  section{
+    padding:50px 6%;
+  }
+
+}
+
+@media(max-width:480px){
+
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .stats{
+    padding:20px 3%;
+  }
+
+  .stat b{
+    font-size:20px;
+  }
+
+  .stat span{
+    font-size:11px;
+  }
+
+  .cta h2{
+    font-size:28px;
+  }
+
+  .section-head h2{
+    font-size:29px;
+  }
+
+  nav{
+    padding:15px 5%;
+  }
+
+  .logo{
+    font-size:19px;
+  }
+
+  nav .btn{
+    padding:10px 13px;
+    font-size:12px;
+  }
+
+}
 </style>
 </head>
+
 <body>
+
+<!-- NAVIGATION -->
 
 <nav>
   <div class="logo">FITNESS<span>30</span></div>
-  <a class="nav-btn" href="https://superprofile.bio/vp/30daysfitnessproduct" target="_blank">Get The Guide ↗</a>
+
+  <a class="btn"
+  href="https://superprofile.bio/vp/30daysfitnessproduct"
+  target="_blank">
+  GET THE GUIDE →
+  </a>
 </nav>
 
+
+<!-- HERO SECTION -->
+
 <header class="hero">
+
   <div>
-    <div class="tag">YOUR 30-DAY FITNESS JOURNEY STARTS HERE</div>
-    <h1>30 DAYS TO A <span>STRONGER YOU.</span></h1>
-    <p>Fitness start karna hai, lekin samajh nahi aa raha kahan se shuru karein? Follow karo ek simple Hinglish workout aur Indian diet guide.</p>
-    <a class="btn" href="https://superprofile.bio/vp/30daysfitnessproduct" target="_blank">GET YOUR FITNESS GUIDE →</a>
-    <p style="font-size:12px;margin-top:15px">📘 100 Pages • Hinglish • Digital Download</p>
+
+    <div class="tag">
+      YOUR FITNESS JOURNEY STARTS HERE
+    </div>
+
+    <h1>
+      30 DAYS TO A
+      <span>STRONGER YOU.</span>
+    </h1>
+
+    <p>
+      Fitness start karna hai lekin samajh nahi aa raha
+      kahan se shuru karein?
+
+      Get a simple Hinglish fitness guide with workout,
+      diet planning and daily tracking.
+    </p>
+
+    <a class="btn"
+    href="https://superprofile.bio/vp/30daysfitnessproduct"
+    target="_blank">
+    BUY NOW / GET THE EBOOK →
+    </a>
+
+    <p class="small-note">
+      📘 100 Pages | Hinglish Guide | Digital Ebook
+    </p>
+
   </div>
-  <div class="hero-art">
-    <strong>💪</strong>
-    <small>START • MOVE • IMPROVE</small>
+
+  <div class="hero-image">
+
+    <img
+    src="30-Day%20Fitness%20Challenge%20Cover.png"
+    alt="30 Days Fitness Challenge Ebook Cover">
+
   </div>
+
 </header>
 
+
+<!-- STATS -->
+
 <div class="stats">
-  <div class="stat"><b>30 Days</b><span>Step-by-step plan</span></div>
-  <div class="stat"><b>100 Pages</b><span>Complete guide</span></div>
-  <div class="stat"><b>Beginner</b><span>Friendly approach</span></div>
+
+  <div class="stat">
+    <b>30 Days</b>
+    <span>Fitness Journey</span>
+  </div>
+
+  <div class="stat">
+    <b>100 Pages</b>
+    <span>Complete Guide</span>
+  </div>
+
+  <div class="stat">
+    <b>Beginner</b>
+    <span>Friendly Approach</span>
+  </div>
+
 </div>
 
+
+<!-- BENEFITS -->
+
 <section>
+
   <div class="section-head">
-    <h2>Ek Guide, Multiple Benefits</h2>
-    <p>Apni fitness journey ko simple aur organised banane ke liye zaroori resources.</p>
+
+    <h2>One Guide. Multiple Benefits.</h2>
+
+    <p>
+      Apni fitness journey ko simple aur organised
+      banane ke liye useful resources.
+    </p>
+
   </div>
+
   <div class="grid">
-    <div class="card"><div class="icon">🏋️</div><h3>30-Day Workout Plan</h3><p>Daily step-by-step workout routine ke saath apni consistency build karein.</p></div>
-    <div class="card"><div class="icon">🥗</div><h3>Indian Diet Plan</h3><p>Indian food choices ke saath diet ko better plan karna seekhein.</p></div>
-    <div class="card"><div class="icon">🔥</div><h3>Beginner Exercises</h3><p>Fitness ki shuruaat karne walon ke liye simple exercise guidance.</p></div>
-    <div class="card"><div class="icon">📅</div><h3>Daily Fitness Tracker</h3><p>Apne daily goals aur progress ko track karne mein madad.</p></div>
-    <div class="card"><div class="icon">🎯</div><h3>Daily Goals</h3><p>Chhote daily targets set karke routine ko organised rakhein.</p></div>
-    <div class="card"><div class="icon">⚡</div><h3>Motivation Guide</h3><p>Consistency aur discipline develop karne ke practical tips.</p></div>
+
+    <div class="card">
+      <div class="icon">🏋️</div>
+      <h3>30-Day Workout Plan</h3>
+      <p>
+        Daily workout routine ke saath
+        apni consistency build karein.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🥗</div>
+      <h3>Indian Diet Plan</h3>
+      <p>
+        Indian food choices ke saath
+        apni diet ko better plan karein.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔥</div>
+      <h3>Beginner Exercises</h3>
+      <p>
+        Fitness journey start karne walon
+        ke liye simple exercise guidance.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📅</div>
+      <h3>Daily Fitness Tracker</h3>
+      <p>
+        Daily goals aur fitness progress
+        ko track karne mein help.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h3>Daily Goals</h3>
+      <p>
+        Small daily targets set karke
+        apna routine organise karein.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">⚡</div>
+      <h3>Motivation Tips</h3>
+      <p>
+        Discipline aur consistency
+        develop karne ke practical tips.
+      </p>
+    </div>
+
   </div>
+
 </section>
 
-<section class="days">
+
+<!-- TRANSFORMATION IMAGE -->
+
+<section class="journey">
+
   <div class="section-head">
-    <h2>Your 30-Day Journey</h2>
-    <p>Ek din mein sab kuch change nahi hota. Small steps se shuruaat karein.</p>
+
+    <div class="tag">YOUR 30-DAY JOURNEY</div>
+
+    <h2>Small Steps. Big Changes.</h2>
+
+    <p>
+      Har din apne goals ki taraf ek step badhayein.
+      Progress har person ke liye different hoti hai.
+    </p>
+
   </div>
+
+  <img
+  class="transformation-image"
+  src="30-Day%20Fitness%20Transformation%20Challenge.png"
+  alt="30 Days Fitness Challenge Transformation">
+
+</section>
+
+
+<!-- 30 DAY PLAN -->
+
+<section>
+
+  <div class="section-head">
+
+    <h2>Your 30-Day Fitness Roadmap</h2>
+
+    <p>
+      Apni routine ko step-by-step build karein.
+    </p>
+
+  </div>
+
   <div class="day-grid">
-    <div class="day"><b>DAY 01–07</b><span>Build your routine</span></div>
-    <div class="day"><b>DAY 08–14</b><span>Stay consistent</span></div>
-    <div class="day"><b>DAY 15–21</b><span>Improve your habits</span></div>
-    <div class="day"><b>DAY 22–30</b><span>Track your progress</span></div>
+
+    <div class="day">
+      <b>DAY 01–07</b>
+      <span>Build Your Routine</span>
+    </div>
+
+    <div class="day">
+      <b>DAY 08–14</b>
+      <span>Stay Consistent</span>
+    </div>
+
+    <div class="day">
+      <b>DAY 15–21</b>
+      <span>Improve Your Habits</span>
+    </div>
+
+    <div class="day">
+      <b>DAY 22–30</b>
+      <span>Track Your Progress</span>
+    </div>
+
   </div>
+
 </section>
 
+
+<!-- WHO IS THIS FOR -->
+
 <section>
+
   <div class="section-head">
+
     <h2>Who Is This Guide For?</h2>
-    <p>Agar aap fitness journey start karna chahte hain, ye guide aapke liye useful ho sakti hai.</p>
+
+    <p>
+      Fitness journey start karne wale beginners
+      ke liye ek useful resource.
+    </p>
+
   </div>
+
   <ul class="benefits">
-    <li>Beginners jo fitness start karna chahte hain</li>
-    <li>Ghar par workout karne wale</li>
-    <li>Apni daily fitness routine improve karne wale</li>
-    <li>Healthy lifestyle develop karna chahne wale</li>
+
+    <li>Beginners jo fitness start karna chahte hain.</li>
+
+    <li>Ghar par workout karne wale.</li>
+
+    <li>Apni daily fitness routine improve karne wale.</li>
+
+    <li>Healthy lifestyle develop karna chahne wale.</li>
+
+    <li>Apne workout aur diet ko organise karna chahne wale.</li>
+
   </ul>
+
 </section>
 
+
+<!-- BUY NOW -->
+
 <section>
-  <div class="cta-panel">
+
+  <div class="cta">
+
     <div class="tag">READY TO GET STARTED?</div>
+
     <h2>Start Your Fitness Journey Today!</h2>
-    <p>100-page Hinglish fitness guide. Apna plan dekhein aur apne goals ki taraf pehla step lein.</p>
-    <a class="btn" href="https://superprofile.bio/vp/30daysfitnessproduct" target="_blank">BUY NOW / GET THE GUIDE →</a>
-    <p style="font-size:12px;margin-top:15px">Secure checkout through SuperProfile</p>
+
+    <p>
+      Get your 100-page Hinglish Fitness Challenge Guide.
+      Workout, diet planning and daily tracking in one ebook.
+    </p>
+
+    <a class="btn"
+    href="https://superprofile.bio/vp/30daysfitnessproduct"
+    target="_blank">
+    GET YOUR EBOOK NOW →
+    </a>
+
+    <p class="small-note">
+      Secure checkout through SuperProfile.
+    </p>
+
   </div>
+
 </section>
 
+
+<!-- FAQ -->
+
 <section>
-  <div class="section-head"><h2>Frequently Asked Questions</h2></div>
-  <div class="faq">
-    <details><summary>Is this guide beginner-friendly?</summary><p>Yes, the guide is presented as a beginner-friendly fitness resource.</p></details>
-    <details><summary>What will I get in this ebook?</summary><p>30-day workout plan, Indian diet plan, beginner exercises, daily tracker and fitness tips.</p></details>
-    <details><summary>Is this a physical book?</summary><p>No, this is a digital guide. Check the SuperProfile checkout page for delivery details.</p></details>
-    <details><summary>Will I get guaranteed results in 30 days?</summary><p>No. Results vary from person to person and depend on consistency, diet, exercise and individual factors.</p></details>
+
+  <div class="section-head">
+
+    <h2>Frequently Asked Questions</h2>
+
   </div>
+
+  <div class="faq">
+
+    <details>
+      <summary>Is this guide beginner-friendly?</summary>
+      <p>
+        Yes, this guide is designed as a beginner-friendly
+        fitness resource.
+      </p>
+    </details>
+
+    <details>
+      <summary>What will I get in this ebook?</summary>
+      <p>
+        Workout planning, Indian diet guidance,
+        beginner exercises and daily fitness tracking.
+      </p>
+    </details>
+
+    <details>
+      <summary>Is this a physical book?</summary>
+      <p>
+        No, this is a digital ebook.
+        Check the SuperProfile checkout page for delivery details.
+      </p>
+    </details>
+
+    <details>
+      <summary>Will I get guaranteed results in 30 days?</summary>
+      <p>
+        No results are guaranteed. Progress depends on
+        consistency, diet, exercise and individual factors.
+      </p>
+    </details>
+
+  </div>
+
 </section>
+
+
+<!-- FOOTER -->
 
 <footer>
-  <p>© 2026 Fitness30 • Your Journey, Your Progress.</p>
-  <p>Fitness information is educational and not a substitute for personalised medical advice.</p>
+
+  <p>© 2026 FITNESS30 | Your Journey, Your Progress.</p>
+
+  <p>
+    Fitness information is educational and is not
+    a substitute for personalised medical advice.
+  </p>
+
 </footer>
 
 </body>
