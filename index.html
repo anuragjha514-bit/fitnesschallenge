@@ -1,56 +1,155 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Shivani ❤️</title>
+<title>30 Days Fitness Challenge | Start Your Transformation</title>
+<meta name="description" content="Start your 30-day fitness journey with a beginner-friendly Hinglish workout and Indian diet guide.">
 <style>
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;padding:25px 14px;display:flex;align-items:center;justify-content:center;overflow-x:hidden;font-family:Georgia,serif;background:linear-gradient(135deg,#ffb6c8,#ffd6e2,#f8b6d0);color:#633044}
-.card{width:min(100%,470px);text-align:center;padding:28px 22px;background:rgba(255,255,255,.91);border:1px solid #fff;border-radius:28px;box-shadow:0 18px 55px #9b315344;animation:rise 1s ease both;position:relative;z-index:2}
-@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
-.photo{width:190px;height:190px;object-fit:cover;object-position:center 35%;border-radius:50%;border:6px solid white;box-shadow:0 0 0 4px #ff9fbd,0 12px 28px #b94d7550;animation:float 3s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
-h1{color:#d6336c;margin:20px 0 10px}p{line-height:1.8}
-button{border:0;border-radius:30px;padding:13px 29px;margin:8px;font-size:17px;cursor:pointer;transition:.25s}
-button:hover{transform:scale(1.08)}
-.yes{background:#e83e72;color:white;box-shadow:0 6px 16px #e83e7244}.no{background:#f4e8ed;color:#754457}
-#letter,#noMessage{display:none;margin-top:24px;animation:rise .8s ease both}
-.poem{background:#fff0f5;padding:18px;border-radius:18px;color:#bf315f;line-height:2;font-style:italic;margin:18px 0}
-.letterText{text-align:left;line-height:1.9}.heart{position:fixed;bottom:-30px;color:#fff7fb;pointer-events:none;z-index:1;animation:floatUp linear forwards}
-@keyframes floatUp{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
-.sparkle{font-size:25px;animation:beat 1.2s infinite}@keyframes beat{50%{transform:scale(1.2)}}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#090d0b;--card:#121a15;--green:#b6ff4a;--white:#f5f8f3;--muted:#a8b2a9}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--white);line-height:1.6}
+a{text-decoration:none;color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 7%;border-bottom:1px solid #263329}
+.logo{font-weight:900;font-size:20px}.logo span{color:var(--green)}
+.nav-btn,.btn{background:var(--green);color:#10160d;padding:13px 22px;border-radius:9px;font-weight:800;display:inline-block}
+.hero{padding:75px 7% 65px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;background:radial-gradient(ellipse at 80% 30%,#263b1b 0%,transparent 45%)}
+.tag{color:var(--green);font-weight:800;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.06;margin:18px 0}
+h1 span{color:var(--green)}
+.hero p{color:var(--muted);font-size:18px;max-width:550px;margin-bottom:25px}
+.hero-art{min-height:330px;border:1px solid #405333;border-radius:24px;background:linear-gradient(145deg,#1b2b1b,#101610);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero-art:before{content:"";position:absolute;width:250px;height:250px;border:35px solid #b6ff4a22;border-radius:50%}
+.hero-art strong{font-size:100px;z-index:1}
+.hero-art small{position:absolute;bottom:25px;color:var(--green);font-weight:900;letter-spacing:3px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:25px 7%;background:#101611}
+.stat{text-align:center;padding:12px}.stat b{display:block;color:var(--green);font-size:25px}.stat span{color:var(--muted);font-size:13px}
+section{padding:65px 7%}
+.section-head{text-align:center;max-width:650px;margin:0 auto 35px}
+.section-head h2{font-size:34px;margin-bottom:10px}
+.section-head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid #263329;border-radius:16px;padding:25px}
+.card .icon{font-size:30px}.card h3{margin:12px 0 7px}.card p{color:var(--muted);font-size:14px}
+.days{background:#101611}
+.day-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.day{background:#172119;padding:18px;border-radius:12px;border:1px solid #2b3a2d}
+.day b{color:var(--green);display:block;font-size:18px}
+.day span{font-size:13px;color:var(--muted)}
+.cta-panel{background:linear-gradient(120deg,#1e3218,#111b13);border:1px solid #405333;border-radius:22px;padding:40px;text-align:center}
+.cta-panel h2{font-size:34px;margin-bottom:12px}
+.cta-panel p{color:var(--muted);margin-bottom:22px}
+.benefits{max-width:650px;margin:auto}
+.benefits li{list-style:none;padding:12px 0;border-bottom:1px solid #263329}
+.benefits li::before{content:"✓";color:var(--green);font-weight:bold;margin-right:12px}
+.faq{max-width:750px;margin:auto}
+details{background:var(--card);padding:18px;margin:10px 0;border-radius:10px}
+summary{cursor:pointer;font-weight:bold}
+details p{color:var(--muted);padding-top:12px}
+footer{text-align:center;padding:30px;color:var(--muted);font-size:13px;border-top:1px solid #263329}
+@media(max-width:750px){
+.hero{grid-template-columns:1fr;padding-top:50px}
+.hero-art{min-height:230px}.hero-art strong{font-size:75px}
+.grid{grid-template-columns:1fr 1fr}
+.day-grid{grid-template-columns:repeat(2,1fr)}
+.nav-btn{padding:10px 13px;font-size:13px}
+}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.stats{padding:15px 3%}.stat b{font-size:20px}section{padding:48px 6%}.cta-panel{padding:28px 18px}}
 </style>
 </head>
 <body>
-<div class="card">
- <div class="sparkle">💗 ✨ 💗</div>
- <img class="photo" src="shivani.jpg" alt="A special photo">
- <h1>Hey Shivani! ❤️</h1>
- <p>I have a little something to tell you...</p>
- <h2 style="color:#d6336c">I LOVE YOU 💖</h2>
- <p>Will you accept my feelings?</p>
- <button class="yes" onclick="sayYes()">YES ❤️</button>
- <button class="no" onclick="sayNo()">NO 🥺</button>
- <section id="letter">
-  <h1>Yay! You made my day 🥹❤️</h1>
-  <div class="poem">Teri muskurahat se meri subah khil jaati hai,<br>Teri ek baat se udaasi bhi muskuraati hai.<br>Pata nahi kya rishta hai dil ka tujhse,<br>Bas teri khushi meri khushi ban jaati hai. 🌷</div>
-  <div class="letterText">
-   <b>Dear Shivani,</b><br><br>
-   Kabhi-kabhi kuch log bina kisi wajah ke dil ke bahut kareeb aa jaate hain… aur tum mere liye unhi mein se ek ho. ❤️<br><br>
-   Tumhari smile, tumhari baatein aur tumhara simple sa andaaz — pata nahi kyun, har cheez special lagti hai. Main shayad har baar apni feelings sahi words mein express na kar paun, lekin dil se kehna chahta hoon ki tum mere liye bahut special ho.<br><br>
-   Main tum par koi pressure nahi daalna chahta. Bas apne dil ki baat tum tak pahunchani thi. Tumhara jawab jo bhi ho, tumhari respect aur happiness mere liye hamesha important rahegi. 💕<br><br>
-   <div class="poem">Chand se roshni udhaar nahi maangi,<br>Tujhse bas ek muskurahat maangi.<br>Saath mile ya na mile ye kismat ki baat hai,<br>Maine toh bas dil se teri khushi maangi. 🌙</div>
-   <b>With lots of care,<br>Someone who really likes you ❤️</b>
+
+<nav>
+  <div class="logo">FITNESS<span>30</span></div>
+  <a class="nav-btn" href="https://superprofile.bio/vp/30daysfitnessproduct" target="_blank">Get The Guide ↗</a>
+</nav>
+
+<header class="hero">
+  <div>
+    <div class="tag">YOUR 30-DAY FITNESS JOURNEY STARTS HERE</div>
+    <h1>30 DAYS TO A <span>STRONGER YOU.</span></h1>
+    <p>Fitness start karna hai, lekin samajh nahi aa raha kahan se shuru karein? Follow karo ek simple Hinglish workout aur Indian diet guide.</p>
+    <a class="btn" href="https://superprofile.bio/vp/30daysfitnessproduct" target="_blank">GET YOUR FITNESS GUIDE →</a>
+    <p style="font-size:12px;margin-top:15px">📘 100 Pages • Hinglish • Digital Download</p>
   </div>
-  <div class="sparkle">🌹 💞 🌹</div>
- </section>
- <section id="noMessage"><h2>It's okay, Shivani ❤️</h2><p>Tumhara answer jo bhi ho, thank you for reading my little letter. Hamesha khush rehna aur muskurate rehna. 🌸</p></section>
+  <div class="hero-art">
+    <strong>💪</strong>
+    <small>START • MOVE • IMPROVE</small>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>30 Days</b><span>Step-by-step plan</span></div>
+  <div class="stat"><b>100 Pages</b><span>Complete guide</span></div>
+  <div class="stat"><b>Beginner</b><span>Friendly approach</span></div>
 </div>
-<script>
-function sayYes(){document.getElementById('letter').style.display='block';document.getElementById('noMessage').style.display='none';hearts();document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'start'});}
-function sayNo(){document.getElementById('noMessage').style.display='block';document.getElementById('letter').style.display='none';document.getElementById('noMessage').scrollIntoView({behavior:'smooth',block:'center'});}
-function hearts(){for(let i=0;i<24;i++){const h=document.createElement('div');h.className='heart';h.textContent=['❤','💗','💕','✨'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(16+Math.random()*22)+'px';h.style.animationDuration=(3+Math.random()*4)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),7500);}}
-</script>
+
+<section>
+  <div class="section-head">
+    <h2>Ek Guide, Multiple Benefits</h2>
+    <p>Apni fitness journey ko simple aur organised banane ke liye zaroori resources.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="icon">🏋️</div><h3>30-Day Workout Plan</h3><p>Daily step-by-step workout routine ke saath apni consistency build karein.</p></div>
+    <div class="card"><div class="icon">🥗</div><h3>Indian Diet Plan</h3><p>Indian food choices ke saath diet ko better plan karna seekhein.</p></div>
+    <div class="card"><div class="icon">🔥</div><h3>Beginner Exercises</h3><p>Fitness ki shuruaat karne walon ke liye simple exercise guidance.</p></div>
+    <div class="card"><div class="icon">📅</div><h3>Daily Fitness Tracker</h3><p>Apne daily goals aur progress ko track karne mein madad.</p></div>
+    <div class="card"><div class="icon">🎯</div><h3>Daily Goals</h3><p>Chhote daily targets set karke routine ko organised rakhein.</p></div>
+    <div class="card"><div class="icon">⚡</div><h3>Motivation Guide</h3><p>Consistency aur discipline develop karne ke practical tips.</p></div>
+  </div>
+</section>
+
+<section class="days">
+  <div class="section-head">
+    <h2>Your 30-Day Journey</h2>
+    <p>Ek din mein sab kuch change nahi hota. Small steps se shuruaat karein.</p>
+  </div>
+  <div class="day-grid">
+    <div class="day"><b>DAY 01–07</b><span>Build your routine</span></div>
+    <div class="day"><b>DAY 08–14</b><span>Stay consistent</span></div>
+    <div class="day"><b>DAY 15–21</b><span>Improve your habits</span></div>
+    <div class="day"><b>DAY 22–30</b><span>Track your progress</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>Who Is This Guide For?</h2>
+    <p>Agar aap fitness journey start karna chahte hain, ye guide aapke liye useful ho sakti hai.</p>
+  </div>
+  <ul class="benefits">
+    <li>Beginners jo fitness start karna chahte hain</li>
+    <li>Ghar par workout karne wale</li>
+    <li>Apni daily fitness routine improve karne wale</li>
+    <li>Healthy lifestyle develop karna chahne wale</li>
+  </ul>
+</section>
+
+<section>
+  <div class="cta-panel">
+    <div class="tag">READY TO GET STARTED?</div>
+    <h2>Start Your Fitness Journey Today!</h2>
+    <p>100-page Hinglish fitness guide. Apna plan dekhein aur apne goals ki taraf pehla step lein.</p>
+    <a class="btn" href="https://superprofile.bio/vp/30daysfitnessproduct" target="_blank">BUY NOW / GET THE GUIDE →</a>
+    <p style="font-size:12px;margin-top:15px">Secure checkout through SuperProfile</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><h2>Frequently Asked Questions</h2></div>
+  <div class="faq">
+    <details><summary>Is this guide beginner-friendly?</summary><p>Yes, the guide is presented as a beginner-friendly fitness resource.</p></details>
+    <details><summary>What will I get in this ebook?</summary><p>30-day workout plan, Indian diet plan, beginner exercises, daily tracker and fitness tips.</p></details>
+    <details><summary>Is this a physical book?</summary><p>No, this is a digital guide. Check the SuperProfile checkout page for delivery details.</p></details>
+    <details><summary>Will I get guaranteed results in 30 days?</summary><p>No. Results vary from person to person and depend on consistency, diet, exercise and individual factors.</p></details>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Fitness30 • Your Journey, Your Progress.</p>
+  <p>Fitness information is educational and not a substitute for personalised medical advice.</p>
+</footer>
+
 </body>
 </html>
